@@ -2,7 +2,7 @@
 
 <table width="100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td width="72%" valign="top">
+    <td width="62%" valign="top">
       <h2>AWS • DevOps • Cloud Infrastructure • Automation</h2>
       <p>I enjoy working with cloud technologies, Linux, scripting, and infrastructure automation.</p>
       <ul>
@@ -11,7 +11,7 @@
         <li>🐧 Interested in Linux, Bash scripting, and containerization</li>
       </ul>
       <h3>Connect with me</h3>
-      <a href="https://linkedin.com/in/dvkantb">
+      <a href="https://www.linkedin.com/in/dvkantb">
         <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
       </a>
     </td>
@@ -40,8 +40,11 @@
   <a href="https://git-scm.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="48" height="48"></a>&nbsp;
   <a href="https://www.python.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48"></a>&nbsp;
   <a href="https://www.gnu.org/software/bash/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" alt="Bash" width="48" height="48"></a>&nbsp;
-  <a href="https://www.mysql.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="58" height="48"></a>&nbsp;
+  <a href="https://www.mysql.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48"></a>&nbsp;
   <a href="https://www.postgresql.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48"></a>&nbsp;
-  <a href="https://developer.hashicorp.com/terraform"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" alt="Terraform" width="48" height="48"></a>&nbsp;
-  <img src="https://img.shields.io/badge/CI%2FCD-Automation-2088FF?style=flat-square" alt="CI/CD" height="28">&nbsp;
+  <a href="https://developer.hashicorp.com/terraform"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" alt="Terraform" width="48" height="48"></a>
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/CI%2FCD-Automation-2088FF?style=flat-square" alt="CI/CD" height="28">
 </p>
